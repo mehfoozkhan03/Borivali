@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      h1 {
+        color: red;
+        text-align: center;
+      }
+
+      h1::before{
+        content: "🤣";
+      }
+      h1::after{
+        content: "🤣";
+      }
+
+      /* Psudo-class */
+
+      /* h1:hover{
+        background: #000;
+        color: rebeccapurple;
+        font-weight: 900;
+        font-size:4rem;
+      } */
+
+      button:focus {
+        color: blue;
+        font-size: 2rem;
+        background: rebeccapurple;
+        border: 0;
+      }
+
+      input:focus {
+        border: 2px solid red;
+        /* outline:2px solid red ; */
+        outline: none;
+      }
+
+      h1:active {
+        color: rebeccapurple;
+      }
+
+      a:link {
+        color: tomato;
+      }
+
+      a:visited {
+        color: aquamarine;
+      }
+
+      a:hover{
+        color: red;
+      }
+
+      a:active {
+        color: orange;
+      }
+
+      /* a{
+        color: black;
+        text-decoration: none;
+      } */
+
+      .parent>div:nth-child(5){
+        color: brown;
+        background: #000;
+      }
+
+
+      p::first-letter{
+        font-size: 4rem;
+        color: chartreuse;
+        font-weight: 900;
+        font-style: italic;
+      }
+
+      p::first-line{
+        color: tomato;
+      }
+
+
+      p::selection{
+        color: blueviolet;
+        background: #000;
+      }
+
+      ul{
+        width: 50%;
+        margin: auto;
+        list-style:lower-roman ;
+
+      }
+
+      li::marker {
+        color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>hello</h1>
+    <button>hello</button>
+    <input type="text" name="input" id="" />
+
+    <a href="https://youtube.com" target="_blank">click</a>
+
+
+    <div class="parent">
+        <div class="child_1">child_1</div>
+        <div class="child_2">child_2</div>
+        <div class="child_3">child_3</div>
+        <div class="child_4">child_4</div>
+    </div>
+
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut, cupiditate! Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo delectus laborum possimus optio quam voluptatibus cum nam tempora alias vel.</p>
+
+    <ul>
+        <li>home</li>
+        <li>about</li>
+        <li>contact</li>
+    </ul>
+  </body>
+</html>
