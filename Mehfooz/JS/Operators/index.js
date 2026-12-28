@@ -10,7 +10,9 @@
 
 5. Converstion
 
-6.bitwise 
+6. bitwise 
+
+7. ternary 
 
 */
 
@@ -144,3 +146,26 @@ let binNum = "1100100";
 
 const convToDec = parseInt(binNum, 2);
 console.log("🚀 ~ convToDec:", convToDec);
+
+var age = 30;
+
+const ans = age > 20 ? "yes gratter" : age < 20 ? "yes lesser" : "no"; // if-else shortcut
+
+let name_2 = "mehfooz";
+
+const greet = `good morning! hello ${name_2} how are you.`;
+console.log("🚀 ~ greet:", greet);
+
+/* condition ? true : false */
+
+/* 
+
+dec -> bin
+
+bin -> dec
+
+bin -> oct
+
+oct -> bin 
+
+*/

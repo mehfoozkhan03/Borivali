@@ -40,4 +40,23 @@ const obj = {
 };
 
 // const ans = obj.passport()
-console.log(obj.passport()?.result ?? "invalid");
+// console.log(obj.passport()?.result ?? "invalid");
+
+// ================== 2 to 4 ==================//
+
+// 1. Array
+
+const arr = [
+  "name",
+  20,
+  false,
+  { name: "name" },
+  [2, 5, 7, 9],
+  function () {
+    console.log("hello world");
+    return "apna admi hai";
+  },
+];
+arr[5]()
+arr[5]()
+console.log("🚀 ~ arr:", arr[5]());
