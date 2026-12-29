@@ -99,7 +99,6 @@ console.log("ans:", ans)
 
   1. == -> data value comp 
 
- 
   2. === -> data type and data value comp
 
   3. < -> less
@@ -135,3 +134,23 @@ const num_1 = 55;
 const num_2 = "55";
 
 console.log("ans",num_1 !== num_2);
+
+//less 
+let a = 20;
+let b = 10;
+console.log(a < b);
+
+//greater
+let ab = 50;
+let ba = 20;
+console.log(ab > ba);
+
+//less then equal
+let abc = 10;
+let bca = 5;
+console.log(abc <= bca);
+
+//grater then equal
+let xyz = 10;
+let pqr = 55;
+console.log(xyz >= pqr);
