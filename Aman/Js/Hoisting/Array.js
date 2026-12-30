@@ -37,3 +37,54 @@ const obj = {
 console.log(obj)
 // const ans = obj.passport()
 // console.log(obj.passport()?.result ?? "invalid");
+
+
+// let arr = [1,2,3,4,5]
+// console.log(arr[0]);
+// console.log(arr[1]);
+// console.log(arr[2]);
+// console.log(arr[3]);
+// console.log(arr[4]);
+
+
+
+// object
+const data = process.argv[process.argv.length -1]
+console.log("data:", data)
+
+let obj1 = {
+    name:"Aman",
+    surname:"Gupta",
+    age:21,
+    married:false,
+    hobbies:{
+        childhood:["BGMI", "COD"]
+        /* childhood :{
+        indoor:[],
+        outdoor:[]
+        } */
+    },
+    passport:() => {
+        return true
+    }
+}
+
+console.log(obj1)
+
+// crud
+
+// read 
+console.log(obj1["passport"]())
+
+//insert
+if (data){
+    obj1.hobbies.childhood=[...obj1.hobbies.childhood,data]
+} 
+
+//update
+obj1.age = 22,
+console.log(obj1);
+
+//delete
+delete obj1.married
+console.log(obj1);
