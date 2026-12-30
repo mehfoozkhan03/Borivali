@@ -135,3 +135,33 @@ const num_1 = 55;
 const num_2 = "55";
 
 console.log("ans",num_1 !== num_2);
+
+
+
+// conversion
+
+let x = "5"
+const conv = Number(x);
+console.log("conv:", conv);
+
+let y = 2 + conv;
+console.log("y:", y);
+
+let decNum = 484;
+
+// Decimal to Binary
+const conToBin = decNum.toString(2);
+console.log("Binary:", conToBin);
+
+// Decimal to Octal
+const conToOct = decNum.toString(8);
+console.log("Octal:", conToOct);
+
+// Decimal to Hexadecimal
+const conToHex = decNum.toString(16);
+console.log("Hexadecimal:", conToHex);
+
+// Binary to Decimal
+let binNum = "1100100"
+console.log("Decimal:", conToBin)
+
