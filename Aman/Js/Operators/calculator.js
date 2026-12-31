@@ -26,7 +26,7 @@ switch (opt){
     return
 
     case "/":
-    console.log("Mul is",num1 / num2);
+    console.log("div is",num1 / num2);
     return
 
     case "%":
