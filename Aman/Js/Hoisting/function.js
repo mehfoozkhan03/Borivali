@@ -21,3 +21,23 @@ myFunc()
 console.log("myFunc():", myFunc());
 console.log("Hello Function");
 
+
+// task 
+let dawat = "veg_biriyani";
+
+function myHome(food) {
+    const response = amanHome(food);
+    return response;
+}
+
+function amanHome(dawatfood) {
+    const response = devHome(dawatfood);
+    return `${response} and Aman`;
+}
+
+function devHome(items) {
+    return `Thank you for ${items} from dev`;
+}
+
+const apna_admin = myHome(dawat);
+console.log("apna_admin:", apna_admin)
